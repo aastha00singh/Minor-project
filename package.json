@@ -1,0 +1,19 @@
+{
+  "name": "smart-sehar-platform",
+  "version": "1.0.0",
+  "description": "Smart Sehar - Integrated Public Transport and Civic Services Web Application",
+  "scripts": {
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"blue,green\" \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "start": "npm --prefix server start",
+    "start:server": "npm --prefix server start",
+    "start:client": "npm --prefix client run dev",
+    "seed": "npm --prefix server run seed",
+    "test:api": "npm --prefix server run test:api",
+    "build": "npm --prefix client run build",
+    "vercel-build": "npm --prefix server install --omit=dev && npm --prefix client install && npm --prefix client run build",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
